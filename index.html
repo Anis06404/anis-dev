@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anis - Full Stack Developer</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800;900&display=swap" rel="stylesheet">
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-100 selection:bg-cyan-500 selection:text-slate-950">
+
+  <!-- ================= NAVBAR ================= -->
+  <nav class="fixed top-0 left-0 w-full bg-slate-900/90 backdrop-blur-md border-b border-slate-800 z-50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <a href="#home" class="text-2xl font-black tracking-wider bg-gradient-to-r from-cyan-400 via-blue-500 to-indigo-500 bg-clip-text text-transparent">
+        ANIS<span class="text-slate-500 text-sm font-medium">.DEV</span>
+      </a>
+
+      <div class="hidden md:flex gap-8 text-sm font-semibold tracking-wide text-slate-300">
+        <a href="#about" class="hover:text-cyan-400 transition">About</a>
+        <a href="#services" class="hover:text-cyan-400 transition">Services</a>
+        <a href="#skills" class="hover:text-cyan-400 transition">Skills & Stack</a>
+        <a href="#projects" class="hover:text-cyan-400 transition">Projects</a>
+        <a href="#contact" class="hover:text-cyan-400 transition">Contact</a>
+      </div>
+
+      <a href="https://wa.me/923449538789?text=Hi%20Anis,%20I%20want%20to%20build%20a%20website." target="_blank" class="hidden md:flex items-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-bold px-5 py-2.5 rounded-xl text-sm transition-all shadow-lg shadow-emerald-500/20">
+        <i data-lucide="message-square" class="w-4 h-4"></i> WhatsApp: 03449538789
+      </a>
+
+      <button id="menu-btn" class="md:hidden text-slate-300 focus:outline-none">
+        <i data-lucide="menu" class="w-7 h-7"></i>
+      </button>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden bg-slate-900 border-b border-slate-800 px-6 py-6 space-y-4">
+      <a href="#about" class="mobile-link block text-lg font-medium hover:text-cyan-400">About</a>
+      <a href="#services" class="mobile-link block text-lg font-medium hover:text-cyan-400">Services</a>
+      <a href="#skills" class="mobile-link block text-lg font-medium hover:text-cyan-400">Skills</a>
+      <a href="#projects" class="mobile-link block text-lg font-medium hover:text-cyan-400">Projects</a>
+      <a href="#contact" class="mobile-link block text-lg font-medium hover:text-cyan-400">Contact</a>
+      <a href="https://wa.me/923449538789?text=Hi%20Anis,%20I%20want%20to%20build%20a%20website." target="_blank" class="flex items-center justify-center gap-2 bg-emerald-500 text-slate-950 font-bold px-4 py-3 rounded-xl text-sm w-full mt-4">
+        <i data-lucide="message-square" class="w-5 h-5"></i> Chat on WhatsApp (03449538789)
+      </a>
+    </div>
+  </nav>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section id="home" class="pt-36 pb-24 px-6 max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-12">
+    <div class="space-y-6 md:w-3/5 text-center md:text-left">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 bg-cyan-950/80 border border-cyan-800/60 rounded-full text-cyan-400 text-xs font-semibold tracking-wider">
+        <i data-lucide="globe" class="w-3.5 h-3.5"></i> FULL STACK DEVELOPER & FREELANCER
+      </div>
+      
+      <h1 class="text-4xl sm:text-6xl font-black tracking-tight leading-tight">
+        Modern Web Development By <span class="bg-gradient-to-r from-cyan-400 via-blue-400 to-indigo-400 bg-clip-text text-transparent">Anis</span>
+      </h1>
+      
+      <p class="text-slate-400 text-base sm:text-lg leading-relaxed max-w-2xl">
+        Aapke business ya personal brand ke liye high-speed, modern, aur interactive websites. Built with HTML, CSS, Tailwind CSS, JavaScript, React.js, aur Node.js.
+      </p>
+
+      <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start pt-2">
+        <a href="https://wa.me/923449538789?text=Hi%20Anis,%20I%20want%20to%20build%20a%20website." target="_blank" class="bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold px-8 py-4 rounded-xl transition-all flex items-center justify-center gap-3 shadow-lg shadow-cyan-500/25">
+          Order Your Website <i data-lucide="arrow-up-right" class="w-5 h-5"></i>
+        </a>
+        <a href="#projects" class="border border-slate-700 hover:border-slate-500 bg-slate-900/50 px-8 py-4 rounded-xl font-semibold transition-all flex items-center justify-center gap-2 text-slate-300">
+          View Live Projects
+        </a>
+      </div>
+
+      <div class="pt-6 flex flex-wrap items-center justify-center md:justify-start gap-6 text-slate-400 text-sm">
+        <div class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400"></i> Fast Delivery</div>
+        <div class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400"></i> Responsive UI</div>
+        <div class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400"></i> Clean Code</div>
+      </div>
+    </div>
+
+    <div class="md:w-2/5 w-full flex justify-center">
+      <div class="relative w-full max-w-sm rounded-2xl bg-slate-900 border border-slate-800 p-6 shadow-2xl shadow-cyan-950/40">
+        <div class="flex items-center justify-between pb-4 border-b border-slate-800">
+          <div class="flex gap-2">
+            <div class="w-3 h-3 rounded-full bg-red-500/80"></div>
+            <div class="w-3 h-3 rounded-full bg-yellow-500/80"></div>
+            <div class="w-3 h-3 rounded-full bg-green-500/80"></div>
+          </div>
+          <span class="text-xs font-mono text-slate-500">developer.config.js</span>
+        </div>
+
+        <div class="py-6 space-y-3 font-mono text-xs sm:text-sm">
+          <div class="text-slate-400"><span class="text-purple-400">const</span> developer = {</div>
+          <div class="pl-4 text-slate-300">name: <span class="text-emerald-400">'Anis'</span>,</div>
+          <div class="pl-4 text-slate-300">role: <span class="text-emerald-400">'Full Stack Developer'</span>,</div>
+          <div class="pl-4 text-slate-300">whatsapp: <span class="text-cyan-400">'03449538789'</span>,</div>
+          <div class="pl-4 text-slate-300">status: <span class="text-yellow-400">'Open For Projects'</span></div>
+          <div class="text-slate-400">};</div>
+        </div>
+
+        <div class="pt-4 border-t border-slate-800 flex justify-between items-center">
+          <span class="text-xs text-slate-500">Need a website?</span>
+          <a href="https://wa.me/923449538789" target="_blank" class="text-xs font-bold text-emerald-400 hover:underline flex items-center gap-1">
+            Chat on WhatsApp &rarr;
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT SECTION ================= -->
+  <section id="about" class="py-20 bg-slate-900/40 border-y border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="max-w-3xl mx-auto text-center space-y-4">
+        <h2 class="text-3xl font-extrabold">About Me</h2>
+        <p class="text-slate-400 leading-relaxed text-base">
+          Mera naam <span class="text-cyan-400 font-bold">Anis</span> hai. Main ek dedicated Full Stack Web Developer hoon jo client-focused aur business-oriented websites design aur develop karta hai. HTML5, CSS3, Tailwind CSS, JavaScript, React JS, Node.js, Express, aur MongoDB mein mera hands-on experience hai.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SERVICES SECTION ================= -->
+  <section id="services" class="py-20 max-w-7xl mx-auto px-6">
+    <div class="text-center max-w-2xl mx-auto mb-16">
+      <h2 class="text-3xl font-extrabold mb-4">Services I Provide</h2>
+      <p class="text-slate-400">Agar aapko custom website ya web app banwani hai, toh yeh services available hain.</p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="bg-slate-900 border border-slate-800/80 p-8 rounded-2xl hover:border-cyan-500/50 transition-all">
+        <div class="w-12 h-12 bg-slate-950 border border-slate-800 rounded-xl flex items-center justify-center mb-6 text-cyan-400">
+          <i data-lucide="layout" class="w-6 h-6"></i>
+        </div>
+        <h3 class="text-xl font-bold mb-3">Custom Website Design</h3>
+        <p class="text-slate-400 text-sm leading-relaxed">Personal portfolio, business websites, aur landing pages jo fully responsive aur mobile-friendly hon.</p>
+      </div>
+
+      <div class="bg-slate-900 border border-slate-800/80 p-8 rounded-2xl hover:border-cyan-500/50 transition-all">
+        <div class="w-12 h-12 bg-slate-950 border border-slate-800 rounded-xl flex items-center justify-center mb-6 text-cyan-400">
+          <i data-lucide="code" class="w-6 h-6"></i>
+        </div>
+        <h3 class="text-xl font-bold mb-3">React.js Web Apps</h3>
+        <p class="text-slate-400 text-sm leading-relaxed">Dynamic, interactive, aur single-page web applications using React.js aur Tailwind CSS.</p>
+      </div>
+
+      <div class="bg-slate-900 border border-slate-800/80 p-8 rounded-2xl hover:border-cyan-500/50 transition-all">
+        <div class="w-12 h-12 bg-slate-950 border border-slate-800 rounded-xl flex items-center justify-center mb-6 text-cyan-400">
+          <i data-lucide="database" class="w-6 h-6"></i>
+        </div>
+        <h3 class="text-xl font-bold mb-3">Full Stack & API Development</h3>
+        <p class="text-slate-400 text-sm leading-relaxed">Node.js, Express, aur MongoDB ke zariye secure backend systems aur RESTful APIs development.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TECH STACK SECTION ================= -->
+  <section id="skills" class="py-20 bg-slate-900/40 border-y border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <h2 class="text-3xl font-extrabold mb-4">Complete Tech Stack</h2>
+        <p class="text-slate-400">In technologies ka istemal karke aapki website taiyar ki jati hai.</p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="p-6 bg-slate-900 border border-slate-800 rounded-2xl flex items-start gap-4">
+          <div class="p-3 bg-slate-950 rounded-xl border border-slate-800 text-orange-500"><i data-lucide="code-2"></i></div>
+          <div><h3 class="font-bold text-slate-100">HTML5</h3><p class="text-xs text-slate-400">Semantic Web Markup</p></div>
+        </div>
+
+        <div class="p-6 bg-slate-900 border border-slate-800 rounded-2xl flex items-start gap-4">
+          <div class="p-3 bg-slate-950 rounded-xl border border-slate-800 text-blue-500"><i data-lucide="palette"></i></div>
+          <div><h3 class="font-bold text-slate-100">CSS3 & Flexbox/Grid</h3><p class="text-xs text-slate-400">Custom Styling & Layouts</p></div>
+        </div>
+
+        <div class="p-6 bg-slate-900 border border-slate-800 rounded-2xl flex items-start gap-4">
+          <div class="p-3 bg-slate-950 rounded-xl border border-slate-800 text-cyan-400"><i data-lucide="layers"></i></div>
+          <div><h3 class="font-bold text-slate-100">Tailwind CSS</h3><p class="text-xs text-slate-400">Utility-First Framework</p></div>
+        </div>
+
+        <div class="p-6 bg-slate-900 border border-slate-800 rounded-2xl flex items-start gap-4">
+          <div class="p-3 bg-slate-950 rounded-xl border border-slate-800 text-yellow-400"><i data-lucide="terminal"></i></div>
+          <div><h3 class="font-bold text-slate-100">JavaScript (ES6+)</h3><p class="text-xs text-slate-400">Logic & Interactivity</p></div>
+        </div>
+
+        <div class="p-6 bg-slate-900 border border-slate-800 rounded-2xl flex items-start gap-4">
+          <div class="p-3 bg-slate-950 rounded-xl border border-slate-800 text-blue-400"><i data-lucide="component"></i></div>
+          <div><h3 class="font-bold text-slate-100">React JS</h3><p class="text-xs text-slate-400">Frontend UI Library</p></div>
+        </div>
+
+        <div class="p-6 bg-slate-900 border border-slate-800 rounded-2xl flex items-start gap-4">
+          <div class="p-3 bg-slate-950 rounded-xl border border-slate-800 text-emerald-400"><i data-lucide="server"></i></div>
+          <div><h3 class="font-bold text-slate-100">Node.js & Express</h3><p class="text-xs text-slate-400">Backend Server Runtime</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROJECTS SECTION ================= -->
+  <section id="projects" class="py-20 max-w-7xl mx-auto px-6">
+    <div class="text-center max-w-2xl mx-auto mb-16">
+      <h2 class="text-3xl font-extrabold mb-4">Sample Projects</h2>
+      <p class="text-slate-400">Aapki requirement ke mutabiq bane hue modern web apps.</p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between">
+        <div>
+          <span class="text-xs font-bold text-cyan-400 bg-cyan-950/80 px-3 py-1 rounded-md border border-cyan-800/50 inline-block mb-4">REACT + TAILWIND</span>
+          <h3 class="text-xl font-bold mb-2">E-Commerce Web App</h3>
+          <p class="text-slate-400 text-sm mb-6 leading-relaxed">Product display, cart functionality, aur responsive design ke sath store front.</p>
+        </div>
+        <a href="#contact" class="text-sm font-bold text-cyan-400 hover:underline flex items-center gap-1">Inquire Project &rarr;</a>
+      </div>
+
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between">
+        <div>
+          <span class="text-xs font-bold text-cyan-400 bg-cyan-950/80 px-3 py-1 rounded-md border border-cyan-800/50 inline-block mb-4">FULL STACK</span>
+          <h3 class="text-xl font-bold mb-2">Business & Client Portal</h3>
+          <p class="text-slate-400 text-sm mb-6 leading-relaxed">Companies aur services ke liye modern dark-themed web platform.</p>
+        </div>
+        <a href="#contact" class="text-sm font-bold text-cyan-400 hover:underline flex items-center gap-1">Inquire Project &rarr;</a>
+      </div>
+
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between">
+        <div>
+          <span class="text-xs font-bold text-cyan-400 bg-cyan-950/80 px-3 py-1 rounded-md border border-cyan-800/50 inline-block mb-4">NODE.JS + REACT</span>
+          <h3 class="text-xl font-bold mb-2">Interactive Dashboard</h3>
+          <p class="text-slate-400 text-sm mb-6 leading-relaxed">Real-time stats, dynamic analytics, aur clean user dashboard UI.</p>
+        </div>
+        <a href="#contact" class="text-sm font-bold text-cyan-400 hover:underline flex items-center gap-1">Inquire Project &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT SECTION ================= -->
+  <section id="contact" class="py-20 bg-slate-900/40 border-t border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-start">
+      
+      <div class="space-y-6">
+        <h2 class="text-3xl font-extrabold">Website Banwani Hai? Contact Karein!</h2>
+        <p class="text-slate-400 leading-relaxed">
+          Aap apne business, store, ya personal portfolio ke liye custom website banwane ke liye direct WhatsApp par rabta kar sakte hain.
+        </p>
+
+        <a href="https://wa.me/923449538789?text=Hi%20Anis,%20I%20want%20to%20build%20a%20website." target="_blank" class="flex items-center gap-4 p-5 bg-slate-900 border border-slate-800 rounded-2xl hover:border-emerald-500/50 transition-all group">
+          <div class="p-3 bg-emerald-950 text-emerald-400 rounded-xl group-hover:scale-110 transition">
+            <i data-lucide="phone" class="w-6 h-6"></i>
+          </div>
+          <div>
+            <p class="text-xs text-slate-500 font-bold uppercase">WhatsApp Direct Link</p>
+            <p class="text-xl font-black text-slate-100">03449538789</p>
+          </div>
+        </a>
+      </div>
+
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-8">
+        <h3 class="text-xl font-bold mb-6">Direct Order / Message Form</h3>
+        <form id="contact-form" class="space-y-4">
+          <div>
+            <label class="block text-xs font-semibold text-slate-400 uppercase mb-2">Aapka Naam</label>
+            <input type="text" id="user-name" required placeholder="Enter your name" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-slate-100 focus:outline-none focus:border-cyan-500 transition">
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold text-slate-400 uppercase mb-2">Aapka Message / Requirements</label>
+            <textarea id="user-msg" rows="4" required placeholder="Website ki details likhein..." class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-slate-100 focus:outline-none focus:border-cyan-500 transition"></textarea>
+          </div>
+
+          <button type="submit" class="w-full bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold py-4 rounded-xl transition flex items-center justify-center gap-2">
+            Send via WhatsApp <i data-lucide="send" class="w-4 h-4"></i>
+          </button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="py-8 bg-slate-950 border-t border-slate-900 text-center text-slate-600 text-xs">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col sm:flex-row justify-between items-center gap-4">
+      <p>© 2026 Anis. All rights reserved.</p>
+      <a href="https://wa.me/923449538789" target="_blank" class="text-slate-400 hover:text-cyan-400 font-bold">WhatsApp: 03449538789</a>
+    </div>
+  </footer>
+
+  <!-- ================= JAVASCRIPT ================= -->
+  <script>
+    lucide.createIcons();
+
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const mobileLinks = document.querySelectorAll('.mobile-link');
+
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+
+    const form = document.getElementById('contact-form');
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('user-name').value;
+      const msg = document.getElementById('user-msg').value;
+      
+      const whatsappUrl = `https://wa.me/923449538789?text=Hi%20Anis,%20My%20name%20is%20${encodeURIComponent(name)}.%20${encodeURIComponent(msg)}`;
+      window.open(whatsappUrl, '_blank');
+    });
+  </script>
+</body>
+</html>
